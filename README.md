@@ -1,5 +1,4 @@
 # Student_Marks_Prediction
-## Student Marks Prediction Using Machine Learning
 
 ## Introduction
 
@@ -41,3 +40,9 @@ Linear Regression
 The project demonstrates how Machine Learning can identify relationships between study hours and student marks and make predictions using sample data.
 
 ## Note: This is an educational project using simulated data. Predictions are estimates, not guaranteed exam results.
+
+## Team 
+
+Satyam Agnihotri
+
+Shivani Diwedi
